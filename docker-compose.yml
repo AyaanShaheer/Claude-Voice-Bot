@@ -1,0 +1,6 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    ports:
+      - "7860:7860"  # Map port 7860 in the container to port 7860 on the host
